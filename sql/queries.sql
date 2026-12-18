@@ -61,3 +61,10 @@ SELECT OverTime, IncomeBand,
 FROM employees
 GROUP BY OverTime, IncomeBand
 ORDER BY attrition_pct DESC;
+
+
+
+## Results
+Dono models compare kiye. Logistic Regression ka recall aur AUC Random Forest se behtar tha, isliye use chuna.
+Recall X, Precision Y, AUC Z (apne numbers daalo).
+Imbalanced data ke liye class_weight="balanced" use kiya.
