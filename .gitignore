@@ -4,3 +4,5 @@ __pycache__/
 .ipynb_checkpoints/
 .agents/
 .claude/
+data/hr.csv.csv
+data/hr.csv
